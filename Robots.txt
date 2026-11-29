@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://natik3508-afk.github.io/strike-plane-3d-web/sitemap.xml
